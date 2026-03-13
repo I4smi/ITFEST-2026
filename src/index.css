@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 96%;
+
+    --card: 217 33% 15%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 217 33% 15%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 142 71% 45%;
+    --primary-foreground: 222 47% 8%;
+
+    --secondary: 217 33% 20%;
+    --secondary-foreground: 210 40% 90%;
+
+    --muted: 217 33% 18%;
+    --muted-foreground: 215 20% 55%;
+
+    --accent: 187 85% 53%;
+    --accent-foreground: 222 47% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 22%;
+    --input: 217 33% 22%;
+    --ring: 142 71% 45%;
+
+    --radius: 0.75rem;
+
+    --xp: 45 93% 58%;
+    --streak: 25 95% 53%;
+    --correct: 142 71% 45%;
+    --wrong: 0 84% 60%;
+    --glow-primary: 0 0% 0% / 0;
+
+    --sidebar-background: 222 47% 9%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 142 71% 45%;
+    --sidebar-primary-foreground: 222 47% 8%;
+    --sidebar-accent: 217 33% 18%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 217 33% 22%;
+    --sidebar-ring: 142 71% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  code, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .glow-primary {
+    box-shadow: 0 0 20px hsl(142 71% 45% / 0.15), 0 0 40px hsl(142 71% 45% / 0.05);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 20px hsl(187 85% 53% / 0.15), 0 0 40px hsl(187 85% 53% / 0.05);
+  }
+
+  .glow-xp {
+    box-shadow: 0 0 20px hsl(45 93% 58% / 0.2);
+  }
+}
